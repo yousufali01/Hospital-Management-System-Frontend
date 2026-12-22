@@ -15,7 +15,7 @@
         <a class="brand" href="admin_dashboard.html">U-CARE</a>
         <span class="portal-tag">ADMIN PORTAL</span>
         <!-- Portal Navigation Links -->
-        <nav class="side-nav">
+        <nav class="side-nav" aria-label="Admin navigation">
           <a class="active" href="admin_dashboard.html">Dashboard</a>
           <a href="admin_doctors.html">Doctors</a>
           <a href="admin_specialties.html">Specialties</a>
@@ -37,51 +37,58 @@
           <div class="topbar-actions">
             <input aria-label="Search" placeholder="Search doctors, patients...">
             <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="admin_token_settings.html"><span class="avatar" aria-hidden="true">AD</span><span>Admin</span></a>
           </div>
         </header>
         <div class="content">
-          <!-- Page Content Section -->
+          <!-- Page Intro -->
           <section class="welcome">
-            <h2>Hospital overview</h2>
-            <p>UCare Hospital Management · Monday, 22 December 2026</p>
+            <div>
+              <h2>Hospital overview</h2>
+              <p>UCare Hospital Management · Monday, 22 December 2026</p>
+            </div>
+            <div class="welcome-actions">
+              <a class="button primary" href="admin_add_doctor.html">+ Add Doctor</a>
+              <a class="button" href="admin_report_preview.html">View reports</a>
+            </div>
           </section>
-          <!-- Page Content Section -->
+          <!-- Key Statistics -->
           <section class="grid stats">
             <!-- Information Card -->
-            <article class="stat">
+            <article class="stat stat-doctors">
               <strong>24</strong>
               <span>Active doctors</span>
               <small>Across 8 specialties</small>
             </article>
             <!-- Information Card -->
-            <article class="stat">
+            <article class="stat stat-appointments">
               <strong>186</strong>
               <span>Today's appointments</span>
               <small>142 completed · 44 remaining</small>
             </article>
             <!-- Information Card -->
-            <article class="stat">
+            <article class="stat stat-waiting">
               <strong>12</strong>
               <span>Patients waiting</span>
               <small>Across all departments</small>
             </article>
           </section>
-          <!-- Page Content Section -->
+          <!-- Operational Statistics -->
           <section class="grid stats">
             <!-- Information Card -->
-            <article class="stat">
+            <article class="stat stat-emergency">
               <strong>03</strong>
               <span>Emergency cases</span>
               <small>Priority desk active</small>
             </article>
             <!-- Information Card -->
-            <article class="stat">
+            <article class="stat stat-specialties">
               <strong>08</strong>
               <span>Specialties</span>
               <small>All departments available</small>
             </article>
             <!-- Information Card -->
-            <article class="stat">
+            <article class="stat stat-completion">
               <strong>92%</strong>
               <span>Queue completion</span>
               <small>Today's service progress</small>

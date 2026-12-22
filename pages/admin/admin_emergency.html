@@ -15,7 +15,7 @@
         <a class="brand" href="admin_dashboard.html">U-CARE</a>
         <span class="portal-tag">ADMIN PORTAL</span>
         <!-- Portal Navigation Links -->
-        <nav class="side-nav">
+        <nav class="side-nav" aria-label="Admin navigation">
           <a href="admin_dashboard.html">Dashboard</a>
           <a href="admin_doctors.html">Doctors</a>
           <a href="admin_specialties.html">Specialties</a>
@@ -35,8 +35,10 @@
         <header class="topbar">
           <h1>Emergency Desk</h1>
           <div class="topbar-actions">
+            <input aria-label="Search" placeholder="Search tokens, patients...">
             <a class="button danger" href="#priority-override">Priority controls</a>
             <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="admin_token_settings.html"><span class="avatar" aria-hidden="true">AD</span><span>Admin</span></a>
           </div>
         </header>
         <div class="content">
@@ -49,19 +51,19 @@
           <!-- Page Content Section -->
           <section class="grid stats spaced-section">
             <!-- Information Card -->
-            <article class="stat">
+            <article class="stat stat-emergency">
               <strong>03</strong>
               <span>Open emergency cases</span>
               <small>Requires triage review</small>
             </article>
             <!-- Information Card -->
-            <article class="stat">
+            <article class="stat stat-waiting">
               <strong>01</strong>
               <span>Awaiting chamber</span>
               <small>Emergency token E-001</small>
             </article>
             <!-- Information Card -->
-            <article class="stat">
+            <article class="stat stat-resolved">
               <strong>02</strong>
               <span>Resolved today</span>
               <small>Completed assessments</small>
@@ -75,7 +77,7 @@
             </div>
             <div class="table-wrap">
               <!-- Patient, Doctor, or Token Details Table -->
-              <table>
+              <table class="table-stack">
                 <thead>
                   <tr>
                     <th>Token</th>
@@ -88,40 +90,40 @@
                 </thead>
                 <tbody>
                   <tr class="emergency-row">
-                    <td class="token">E-001</td>
-                    <td>
+                    <td class="token" data-label="Token">E-001</td>
+                    <td data-label="Patient / arrival">
                       <strong>Unknown male, 45</strong>
                       <br>
                       <small>Arrived 09:48 AM</small>
                     </td>
-                    <td>Dr. Yousuf Ali</td>
-                    <td>Chamber 02</td>
-                    <td><span class="pill red">Emergency</span></td>
-                    <td><a class="button primary" href="../doctor/doctor_queue.html">Open queue</a></td>
+                    <td data-label="Assigned doctor">Dr. Yousuf Ali</td>
+                    <td data-label="Chamber">Chamber 02</td>
+                    <td data-label="Priority"><span class="pill red">Emergency</span></td>
+                    <td data-label="Action"><a class="button primary" href="../doctor/doctor_queue.html">Open queue</a></td>
                   </tr>
                   <tr>
-                    <td class="token">E-002</td>
-                    <td>
+                    <td class="token" data-label="Token">E-002</td>
+                    <td data-label="Patient / arrival">
                       <strong>Patient UC-19341</strong>
                       <br>
                       <small>Arrived 10:16 AM</small>
                     </td>
-                    <td>Dr. Nadia Karim</td>
-                    <td>Chamber 04</td>
-                    <td><span class="pill orange">Urgent</span></td>
-                    <td><a class="button outline" href="../doctor/doctor_queue.html">Open queue</a></td>
+                    <td data-label="Assigned doctor">Dr. Nadia Karim</td>
+                    <td data-label="Chamber">Chamber 04</td>
+                    <td data-label="Priority"><span class="pill orange">Urgent</span></td>
+                    <td data-label="Action"><a class="button outline" href="../doctor/doctor_queue.html">Open queue</a></td>
                   </tr>
                   <tr>
-                    <td class="token">E-003</td>
-                    <td>
+                    <td class="token" data-label="Token">E-003</td>
+                    <td data-label="Patient / arrival">
                       <strong>Patient UC-17802</strong>
                       <br>
                       <small>Arrived 10:24 AM</small>
                     </td>
-                    <td>Unassigned</td>
-                    <td>Emergency bay</td>
-                    <td><span class="pill red">Needs assignment</span></td>
-                    <td><a class="button outline" href="admin_doctors.html">Assign doctor</a></td>
+                    <td data-label="Assigned doctor">Unassigned</td>
+                    <td data-label="Chamber">Emergency bay</td>
+                    <td data-label="Priority"><span class="pill red">Needs assignment</span></td>
+                    <td data-label="Action"><a class="button outline" href="admin_doctors.html">Assign doctor</a></td>
                   </tr>
                 </tbody>
               </table>

@@ -15,7 +15,7 @@
         <a class="brand" href="admin_dashboard.html">U-CARE</a>
         <span class="portal-tag">ADMIN PORTAL</span>
         <!-- Portal Navigation Links -->
-        <nav class="side-nav">
+        <nav class="side-nav" aria-label="Admin navigation">
           <a href="admin_dashboard.html">Dashboard</a>
           <a href="admin_doctors.html">Doctors</a>
           <a class="active" href="admin_specialties.html">Specialties</a>
@@ -35,21 +35,27 @@
         <header class="topbar">
           <h1>Specialties</h1>
           <div class="topbar-actions">
+            <input aria-label="Search" placeholder="Search doctors, patients...">
             <a class="button outline" href="#add-specialty">+ Add Specialty</a>
             <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="admin_token_settings.html"><span class="avatar" aria-hidden="true">AD</span><span>Admin</span></a>
           </div>
         </header>
         <div class="content">
           <!-- Page Content Section -->
           <section class="welcome">
-            <h2>Departments and specialties</h2>
-            <p>Manage clinical services and the doctors assigned to each specialty.</p>
+            <div>
+              <h2>Departments and specialties</h2>
+              <p>Manage clinical services and the doctors assigned to each specialty.</p>
+            </div>
+            <span class="pill blue">4 departments</span>
           </section>
           <!-- Page Content Section -->
           <section class="grid actions-grid">
             <!-- Information Card -->
             <article class="card">
               <div class="section-heading">
+                <span class="specialty-icon spec-cardio" aria-hidden="true"></span>
                 <h2>Cardiology</h2>
                 <span class="pill green">Active</span>
               </div>
@@ -69,6 +75,7 @@
             <!-- Information Card -->
             <article class="card">
               <div class="section-heading">
+                <span class="specialty-icon spec-pediatrics" aria-hidden="true"></span>
                 <h2>Pediatrics</h2>
                 <span class="pill green">Active</span>
               </div>
@@ -88,6 +95,7 @@
             <!-- Information Card -->
             <article class="card">
               <div class="section-heading">
+                <span class="specialty-icon spec-neurology" aria-hidden="true"></span>
                 <h2>Neurology</h2>
                 <span class="pill green">Active</span>
               </div>
@@ -107,6 +115,7 @@
             <!-- Information Card -->
             <article class="card">
               <div class="section-heading">
+                <span class="specialty-icon spec-general" aria-hidden="true"></span>
                 <h2>General Medicine</h2>
                 <span class="pill green">Active</span>
               </div>
@@ -132,7 +141,9 @@
       <!-- Modal Content -->
       <div class="modal-panel">
         <a class="modal-close" href="admin_specialties.html" aria-label="Close">×</a>
+        <span class="badge early">Department setup</span>
         <h2>Add Specialty</h2>
+        <p>Create a clinical department so doctors and queues can be grouped under it.</p>
         <!-- Form Fields & Actions -->
         <form action="admin_specialties.html">
           <div class="form-grid">

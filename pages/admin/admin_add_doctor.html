@@ -15,7 +15,7 @@
         <a class="brand" href="admin_dashboard.html">U-CARE</a>
         <span class="portal-tag">ADMIN PORTAL</span>
         <!-- Portal Navigation Links -->
-        <nav class="side-nav">
+        <nav class="side-nav" aria-label="Admin navigation">
           <a href="admin_dashboard.html">Dashboard</a>
           <a class="active" href="admin_doctors.html">Doctors</a>
           <a href="admin_specialties.html">Specialties</a>
@@ -35,14 +35,29 @@
         <header class="topbar">
           <h1>Add Doctor</h1>
           <div class="topbar-actions">
+            <input aria-label="Search" placeholder="Search doctors, patients...">
             <a class="button" href="admin_doctors.html">← Doctor directory</a>
             <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="admin_token_settings.html"><span class="avatar" aria-hidden="true">AD</span><span>Admin</span></a>
           </div>
         </header>
-        <div class="content">
+        <div class="content content-form">
+          <!-- Page Intro -->
+          <section class="welcome">
+            <div>
+              <h2>Register a doctor</h2>
+              <p>Create a provider profile and assign it to a clinical department.</p>
+            </div>
+          </section>
           <!-- Information Card -->
-          <section class="card">
-            <h2>Add New Doctor</h2>
+          <section class="card form-card">
+            <div class="form-card-head">
+              <span class="form-card-icon" aria-hidden="true"></span>
+              <div>
+                <h2>Add New Doctor</h2>
+                <p>Fields marked with an asterisk are required.</p>
+              </div>
+            </div>
             <!-- Form Fields & Actions -->
             <form action="admin_doctors.html">
               <div class="form-grid">

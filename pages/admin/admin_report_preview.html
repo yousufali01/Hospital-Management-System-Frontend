@@ -15,7 +15,7 @@
         <a class="brand" href="admin_dashboard.html">U-CARE</a>
         <span class="portal-tag">ADMIN PORTAL</span>
         <!-- Portal Navigation Links -->
-        <nav class="side-nav">
+        <nav class="side-nav" aria-label="Admin navigation">
           <a href="admin_dashboard.html">Dashboard</a>
           <a href="admin_doctors.html">Doctors</a>
           <a href="admin_specialties.html">Specialties</a>
@@ -35,8 +35,10 @@
         <header class="topbar">
           <h1>Reports and Analytics</h1>
           <div class="topbar-actions">
+            <input aria-label="Search" placeholder="Search reports...">
             <a class="button" href="admin_dashboard.html">← Dashboard</a>
             <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="admin_token_settings.html"><span class="avatar" aria-hidden="true">AD</span><span>Admin</span></a>
           </div>
         </header>
         <div class="content">
@@ -78,19 +80,19 @@
           <!-- Page Content Section -->
           <section class="grid stats">
             <!-- Information Card -->
-            <article class="stat">
+            <article class="stat stat-appointments">
               <strong>186</strong>
               <span>Total appointments</span>
               <small>Today</small>
             </article>
             <!-- Information Card -->
-            <article class="stat">
+            <article class="stat stat-completion">
               <strong>142</strong>
               <span>Visits completed</span>
               <small>76% completion</small>
             </article>
             <!-- Information Card -->
-            <article class="stat">
+            <article class="stat stat-waiting">
               <strong>18 min</strong>
               <span>Average wait time</span>
               <small>Across active queues</small>
@@ -104,44 +106,44 @@
             </div>
             <div class="table-wrap">
               <!-- Patient, Doctor, or Token Details Table -->
-              <table>
+              <table class="table-stack">
                 <thead>
                   <tr>
                     <th>Department</th>
-                    <th>Appointments</th>
-                    <th>Completed</th>
-                    <th>Waiting</th>
-                    <th>Avg. wait</th>
+                    <th class="num">Appointments</th>
+                    <th class="num">Completed</th>
+                    <th class="num">Waiting</th>
+                    <th class="num">Avg. wait</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td>Cardiology</td>
-                    <td>48</td>
-                    <td>38</td>
-                    <td>10</td>
-                    <td>22 min</td>
+                    <td data-label="Department"><strong>Cardiology</strong></td>
+                    <td class="num" data-label="Appointments">48</td>
+                    <td class="num" data-label="Completed">38</td>
+                    <td class="num" data-label="Waiting">10</td>
+                    <td class="num" data-label="Avg. wait">22 min</td>
                   </tr>
                   <tr>
-                    <td>Pediatrics</td>
-                    <td>42</td>
-                    <td>34</td>
-                    <td>8</td>
-                    <td>16 min</td>
+                    <td data-label="Department"><strong>Pediatrics</strong></td>
+                    <td class="num" data-label="Appointments">42</td>
+                    <td class="num" data-label="Completed">34</td>
+                    <td class="num" data-label="Waiting">8</td>
+                    <td class="num" data-label="Avg. wait">16 min</td>
                   </tr>
                   <tr>
-                    <td>Neurology</td>
-                    <td>31</td>
-                    <td>24</td>
-                    <td>7</td>
-                    <td>19 min</td>
+                    <td data-label="Department"><strong>Neurology</strong></td>
+                    <td class="num" data-label="Appointments">31</td>
+                    <td class="num" data-label="Completed">24</td>
+                    <td class="num" data-label="Waiting">7</td>
+                    <td class="num" data-label="Avg. wait">19 min</td>
                   </tr>
                   <tr>
-                    <td>General Medicine</td>
-                    <td>65</td>
-                    <td>46</td>
-                    <td>19</td>
-                    <td>15 min</td>
+                    <td data-label="Department"><strong>General Medicine</strong></td>
+                    <td class="num" data-label="Appointments">65</td>
+                    <td class="num" data-label="Completed">46</td>
+                    <td class="num" data-label="Waiting">19</td>
+                    <td class="num" data-label="Avg. wait">15 min</td>
                   </tr>
                 </tbody>
               </table>
@@ -149,7 +151,9 @@
           </section>
           <!-- Information Card -->
           <section class="card">
-            <h2>Queue overview</h2>
+            <div class="section-heading">
+              <h2>Queue overview</h2>
+            </div>
             <div class="info-grid">
               <div class="info-box">
                 <span>Tokens generated</span>

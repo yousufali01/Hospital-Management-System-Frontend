@@ -15,7 +15,7 @@
         <a class="brand" href="admin_dashboard.html">U-CARE</a>
         <span class="portal-tag">ADMIN PORTAL</span>
         <!-- Portal Navigation Links -->
-        <nav class="side-nav">
+        <nav class="side-nav" aria-label="Admin navigation">
           <a href="admin_dashboard.html">Dashboard</a>
           <a class="active" href="admin_doctors.html">Doctors</a>
           <a href="admin_specialties.html">Specialties</a>
@@ -37,6 +37,7 @@
           <div class="topbar-actions">
             <input aria-label="Search doctors" placeholder="Search doctors...">
             <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="admin_token_settings.html"><span class="avatar" aria-hidden="true">AD</span><span>Admin</span></a>
           </div>
         </header>
         <div class="content">
@@ -45,8 +46,11 @@
             <h2>Doctor Directory</h2>
             <p>Manage hospital doctors, specialties and availability.</p>
           </section>
-          <!-- Information Card -->
+          <!-- Filter Card -->
           <section class="card">
+            <div class="section-heading">
+              <h2>Find a doctor</h2>
+            </div>
             <div class="form-grid">
               <div class="field">
                 <label for="doctor-search">Doctor name</label>
@@ -75,7 +79,7 @@
             </div>
             <div class="table-wrap">
               <!-- Patient, Doctor, or Token Details Table -->
-              <table>
+              <table class="table-stack">
                 <thead>
                   <tr>
                     <th>Doctor</th>
@@ -88,56 +92,56 @@
                 </thead>
                 <tbody>
                   <tr>
-                    <td>
+                    <td data-label="Doctor">
                       <div class="person">
                         <span class="avatar">YA</span>
                         <strong>Dr. Yousuf Ali</strong>
                       </div>
                     </td>
-                    <td>Cardiology</td>
-                    <td>12 years</td>
-                    <td>Mon, Wed · 9 AM</td>
-                    <td><span class="pill green">Active</span></td>
-                    <td><a href="admin_add_doctor.html">Edit</a></td>
+                    <td data-label="Specialty">Cardiology</td>
+                    <td data-label="Experience">12 years</td>
+                    <td data-label="Availability">Mon, Wed · 9 AM</td>
+                    <td data-label="Status"><span class="pill green">Active</span></td>
+                    <td data-label="Actions"><a href="admin_add_doctor.html">Edit</a></td>
                   </tr>
                   <tr>
-                    <td>
+                    <td data-label="Doctor">
                       <div class="person">
                         <span class="avatar">NK</span>
                         <strong>Dr. Nadia Karim</strong>
                       </div>
                     </td>
-                    <td>Pediatrics</td>
-                    <td>9 years</td>
-                    <td>Tue, Fri · 10 AM</td>
-                    <td><span class="pill green">Active</span></td>
-                    <td><a href="admin_add_doctor.html">Edit</a></td>
+                    <td data-label="Specialty">Pediatrics</td>
+                    <td data-label="Experience">9 years</td>
+                    <td data-label="Availability">Tue, Fri · 10 AM</td>
+                    <td data-label="Status"><span class="pill green">Active</span></td>
+                    <td data-label="Actions"><a href="admin_add_doctor.html">Edit</a></td>
                   </tr>
                   <tr>
-                    <td>
+                    <td data-label="Doctor">
                       <div class="person">
                         <span class="avatar">RA</span>
                         <strong>Dr. Rafiq Ahmed</strong>
                       </div>
                     </td>
-                    <td>Neurology</td>
-                    <td>15 years</td>
-                    <td>Mon, Thu · 2 PM</td>
-                    <td><span class="pill orange">On leave</span></td>
-                    <td><a href="admin_add_doctor.html">Edit</a></td>
+                    <td data-label="Specialty">Neurology</td>
+                    <td data-label="Experience">15 years</td>
+                    <td data-label="Availability">Mon, Thu · 2 PM</td>
+                    <td data-label="Status"><span class="pill orange">On leave</span></td>
+                    <td data-label="Actions"><a href="admin_add_doctor.html">Edit</a></td>
                   </tr>
                   <tr>
-                    <td>
+                    <td data-label="Doctor">
                       <div class="person">
                         <span class="avatar">FT</span>
                         <strong>Dr. Farhan Tasnim</strong>
                       </div>
                     </td>
-                    <td>Orthopedics</td>
-                    <td>8 years</td>
-                    <td>Wed, Sat · 11 AM</td>
-                    <td><span class="pill green">Active</span></td>
-                    <td><a href="admin_add_doctor.html">Edit</a></td>
+                    <td data-label="Specialty">Orthopedics</td>
+                    <td data-label="Experience">8 years</td>
+                    <td data-label="Availability">Wed, Sat · 11 AM</td>
+                    <td data-label="Status"><span class="pill green">Active</span></td>
+                    <td data-label="Actions"><a href="admin_add_doctor.html">Edit</a></td>
                   </tr>
                 </tbody>
               </table>

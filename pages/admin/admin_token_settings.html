@@ -15,7 +15,7 @@
         <a class="brand" href="admin_dashboard.html">U-CARE</a>
         <span class="portal-tag">ADMIN PORTAL</span>
         <!-- Portal Navigation Links -->
-        <nav class="side-nav">
+        <nav class="side-nav" aria-label="Admin navigation">
           <a href="admin_dashboard.html">Dashboard</a>
           <a href="admin_doctors.html">Doctors</a>
           <a href="admin_specialties.html">Specialties</a>
@@ -37,14 +37,23 @@
           <div class="topbar-actions">
             <input aria-label="Search" placeholder="Search doctors, patients...">
             <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="admin_token_settings.html"><span class="avatar" aria-hidden="true">AD</span><span>Admin</span></a>
           </div>
         </header>
-        <div class="content">
+        <div class="content content-form">
+          <!-- Page Intro -->
+          <section class="welcome">
+            <div>
+              <h2>Queue configuration</h2>
+              <p>Define how token numbers are issued and how the queue behaves throughout the day.</p>
+            </div>
+          </section>
           <!-- Form Fields & Actions -->
           <form action="admin_token_settings.html">
             <!-- Information Card -->
             <section class="card">
               <h2>Token Generation Rules</h2>
+              <p class="card-lead">Prefixes and limits applied when new tokens are created for each doctor.</p>
               <div class="form-grid">
                 <div class="field">
                   <label for="regular-prefix">Regular token prefix</label>
@@ -67,6 +76,7 @@
             <!-- Information Card -->
             <section class="card">
               <h2>Queue behavior</h2>
+              <p class="card-lead">Control how the queue responds to late arrivals, emergencies and delays.</p>
               <div class="rows">
                 <div class="row">
                   <span>
