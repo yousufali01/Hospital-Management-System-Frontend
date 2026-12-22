@@ -1641,6 +1641,27 @@ th:last-child {
 }
 
 /* ==========================================================================
+   11b. Final audit refinements
+   ========================================================================== */
+.brand {
+  transition: opacity var(--ease, 0.18s ease);
+}
+
+.brand:hover {
+  opacity: 0.82;
+}
+
+/* Inline text links inside cards/tables get a comfortable touch target on phones */
+@media (max-width: 640px) {
+  :is(td, .notification-body, .notification, .card > p) > a:not(.button),
+  :is(td, .notification-body, .notification, .card > p) a:not(.button) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+  }
+}
+
+/* ==========================================================================
    12. Accessibility Preferences
    ========================================================================== */
 @media (prefers-reduced-motion: reduce) {
