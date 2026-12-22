@@ -47,8 +47,9 @@
   margin: 25px 0;
   padding: 20px 26px;
   border: 1px solid #b8dce2;
-  border-radius: 12px;
+  border-radius: var(--radius-lg);
   background: #edf8fa;
+  box-shadow: var(--shadow-sm);
 }
 
 .board-feature .now {
@@ -76,10 +77,10 @@
 /* Airport-Style Token Table */
 .board-table {
   overflow-x: auto;
-  border: 1px solid #dfe4ea;
-  border-radius: 12px;
-  background: #ffffff;
-  box-shadow: 0 8px 24px #17243b0a;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+  box-shadow: var(--shadow-md);
 }
 
 .board-table table {
@@ -91,6 +92,7 @@
 
 .board-table th {
   padding: 17px 20px;
+  border-radius: 0;
   background: #f0f3f6;
   color: #596779;
   font-size: 12px;
@@ -114,6 +116,11 @@
 
 .board-table tr.calling-row {
   background: #f0faf6;
+  box-shadow: inset 4px 0 0 #187b69;
+}
+
+.board-table tbody tr {
+  transition: background-color var(--ease);
 }
 
 .board-table tr.completed-row {
@@ -155,7 +162,7 @@
   gap: 16px;
   margin-top: 20px;
   color: #596779;
-  font-size: 13px;
+  font-size: var(--text-sm);
 }
 
 .board-navigation {
