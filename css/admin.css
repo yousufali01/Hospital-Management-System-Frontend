@@ -1436,30 +1436,65 @@ body.admin-portal {
 }
 
 @media (max-width: 900px) {
+  /* Tablet: dark rail becomes a compact navy header with wrapped navigation */
   .admin-portal .sidebar {
-    padding: 24px 12px 18px;
+    padding: 18px 20px 14px;
+    border-right: 0;
+    border-bottom: 1px solid var(--admin-line);
+    box-shadow: none;
   }
 
   .admin-portal .brand {
-    margin-left: 6px;
-    font-size: 1.28rem;
+    margin: 0 0 8px;
+    font-size: 1.35rem;
   }
 
   .admin-portal .portal-tag {
-    margin: 0 0 22px 6px;
+    margin: 0 0 12px;
+  }
+
+  .admin-portal .side-nav {
+    gap: 6px;
+  }
+
+  .admin-portal .side-nav::before {
+    display: none;
   }
 
   .admin-portal .side-nav a {
-    padding: 0 11px;
-    font-size: 0.86rem;
+    min-height: 42px;
+    padding: 0 12px;
+    font-size: 0.82rem;
+  }
+
+  .admin-portal .side-nav a.active::after {
+    display: none;
+  }
+
+  .admin-portal .side-nav a.live-link {
+    margin-top: 0;
   }
 
   .admin-portal .topbar {
-    padding: 12px 20px;
+    padding: 12px 24px;
+  }
+
+  .admin-portal .content {
+    padding: 24px 24px 48px;
   }
 
   .admin-portal .card {
     padding: 20px;
+  }
+
+  .admin-portal .table-wrap table {
+    min-width: 620px;
+  }
+
+  .admin-portal .table-wrap th,
+  .admin-portal .table-wrap td {
+    padding-right: 11px;
+    padding-left: 11px;
   }
 }
 

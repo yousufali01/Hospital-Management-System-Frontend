@@ -90,8 +90,19 @@ body {
   background: var(--canvas);
   font-size: var(--text-base);
   line-height: 1.55;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+svg {
+  max-width: 100%;
 }
 
 h1,
@@ -758,6 +769,7 @@ th:last-child {
   color: var(--accent-dark);
   font-size: var(--text-lg);
   font-weight: 800;
+  white-space: nowrap;
 }
 
 /* ==========================================================================
@@ -946,11 +958,12 @@ th:last-child {
   top: 0;
   z-index: 3;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-4);
+  gap: 10px var(--space-4);
   min-height: 80px;
-  padding: 0 clamp(20px, 3.5vw, 48px);
+  padding: 10px clamp(20px, 3.5vw, 48px);
   border-bottom: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(10px);
@@ -963,12 +976,16 @@ th:last-child {
 
 .topbar-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-3);
+  justify-content: flex-end;
+  gap: 10px var(--space-3);
+  min-width: 0;
 }
 
 .topbar input {
   width: min(260px, 30vw);
+  min-width: 0;
   height: 44px;
   border-radius: var(--radius);
   background: var(--soft);
@@ -1041,42 +1058,7 @@ th:last-child {
 }
 
 @media (max-width: 900px) {
-  .app-shell {
-    grid-template-columns: 220px minmax(0, 1fr);
-  }
-
-  .sidebar {
-    padding: 28px var(--space-3) var(--space-5);
-  }
-
-  .brand {
-    margin-left: var(--space-3);
-    font-size: 1.75rem;
-  }
-
-  .portal-tag {
-    margin: 0 0 28px var(--space-3);
-  }
-
-  .side-nav a {
-    padding: 0 var(--space-3);
-    font-size: var(--text-base);
-  }
-
-  .stats {
-    gap: var(--space-3);
-  }
-
-  .stat {
-    padding: var(--space-4) var(--space-5);
-  }
-
-  .stat strong {
-    font-size: 1.9rem;
-  }
-}
-
-@media (max-width: 640px) {
+  /* Tablets: the sidebar becomes a wrapped top navigation bar so content gets full width */
   .app-shell {
     display: block;
   }
@@ -1103,14 +1085,12 @@ th:last-child {
 
   .side-nav {
     display: flex;
+    flex-wrap: wrap;
     gap: 6px;
-    overflow-x: auto;
-    padding-bottom: 4px;
   }
 
   .side-nav a {
-    min-width: max-content;
-    min-height: 44px;
+    min-height: 40px;
     padding: 0 var(--space-3);
     font-size: var(--text-sm);
   }
@@ -1130,15 +1110,59 @@ th:last-child {
   .topbar {
     position: static;
     min-height: 66px;
-    padding: 0 var(--space-4);
+    padding: 12px var(--space-4);
+    row-gap: 10px;
   }
 
   .topbar h1 {
     font-size: var(--text-xl);
   }
 
+  .topbar-actions {
+    flex: 1 1 auto;
+    justify-content: flex-end;
+  }
+
   .topbar input {
     display: none;
+  }
+
+  .content {
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .stats {
+    gap: var(--space-3);
+  }
+
+  .stat {
+    padding: var(--space-4) var(--space-5);
+  }
+
+  .stat strong {
+    font-size: 1.9rem;
+  }
+
+  .row {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto;
+    gap: var(--space-3);
+  }
+}
+
+@media (max-width: 640px) {
+  .sidebar {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .side-nav a {
+    min-height: 38px;
+    padding: 0 11px;
+    font-size: 0.8rem;
+  }
+
+  .topbar {
+    min-height: 60px;
+    padding: 10px var(--space-4);
   }
 
   .live-top {
@@ -1152,10 +1176,6 @@ th:last-child {
 
   .user-chip span:last-child {
     display: none;
-  }
-
-  .content {
-    padding: var(--space-6) var(--space-4);
   }
 
   .stats {
@@ -1604,6 +1624,21 @@ th:last-child {
   }
 }
 
+
+/* Keep stat numbers on one line on narrower desktops/tablets */
+@media (max-width: 1100px) {
+  :is(.patient-portal, .doctor-portal) .stat {
+    padding-right: 68px;
+  }
+
+  :is(.patient-portal, .doctor-portal) .stat::before {
+    right: 14px;
+  }
+
+  :is(.patient-portal, .doctor-portal) .stat::after {
+    right: 26px;
+  }
+}
 
 /* ==========================================================================
    12. Accessibility Preferences
