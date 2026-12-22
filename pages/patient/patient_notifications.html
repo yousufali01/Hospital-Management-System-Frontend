@@ -30,7 +30,10 @@
         <!-- Page Header & Navigation -->
         <header class="topbar">
           <h1>Notifications</h1>
-          <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="patient_profile.html"><span class="avatar" aria-hidden="true">RA</span><span>Rahim Ahmed</span></a>
+          </div>
         </header>
         <div class="content">
           <!-- Page Content Section -->
@@ -38,42 +41,39 @@
             <h2>Updates for you</h2>
             <p>Appointment reminders and important care updates.</p>
           </section>
-          <!-- Information Card -->
-          <section class="card">
-            <div class="rows">
-              <!-- Information Card -->
-              <article class="row">
-                <span class="pill orange">Queue update</span>
-                <span>
+          <!-- Notification Cards -->
+          <section class="notification-list" aria-label="Notifications">
+              <article class="notification queue unread">
+                <span class="notification-icon" aria-hidden="true"></span>
+                <div class="notification-body">
+                  <span class="pill orange">Queue update</span>
                   <strong>Your token A024 is 4 places away</strong>
-                  <br>
                   <small>Dr. Yousuf Ali · Estimated wait 25 minutes</small>
-                </span>
-                <small>Just now</small>
+                </div>
+                <small class="notification-time">Just now</small>
               </article>
-              <!-- Information Card -->
-              <article class="row">
-                <span class="pill green">Appointment</span>
-                <span>
+              <article class="notification appointment">
+                <span class="notification-icon" aria-hidden="true"></span>
+                <div class="notification-body">
+                  <span class="pill green">Appointment</span>
                   <strong>Your appointment is confirmed</strong>
-                  <br>
                   <small>Dr. Nadia Karim · Friday, 26 Dec at 9:00 AM</small>
-                </span>
-                <small>Yesterday</small>
+                </div>
+                <small class="notification-time">Yesterday</small>
               </article>
-              <!-- Information Card -->
-              <article class="row">
-                <span class="pill blue">Health record</span>
-                <span>
+              <article class="notification record">
+                <span class="notification-icon" aria-hidden="true"></span>
+                <div class="notification-body">
+                  <span class="pill blue">Health record</span>
                   <strong>Consultation notes are available</strong>
-                  <br>
                   <small>Your latest prescription has been added to your medical records.</small>
-                </span>
-                <small>08 Dec</small>
+                </div>
+                <small class="notification-time">08 Dec</small>
               </article>
-            </div>
           </section>
-          <a class="button outline" href="queue_tracker.html">View live queue</a>
+          <div class="button-row">
+            <a class="button outline" href="queue_tracker.html">View live queue</a>
+          </div>
         </div>
       </main>
     </div>

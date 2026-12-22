@@ -31,7 +31,10 @@
         <!-- Page Header & Navigation -->
         <header class="topbar">
           <h1>Book Appointment</h1>
-          <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="patient_profile.html"><span class="avatar" aria-hidden="true">RA</span><span>Rahim Ahmed</span></a>
+          </div>
         </header>
         <div class="content">
           <!-- Page Content Section -->
@@ -42,55 +45,63 @@
           <!-- Form Fields & Actions -->
           <form action="token_generated.html">
             <!-- Information Card -->
-            <section class="card">
+            <section class="card form-card">
               <h2>Appointment details</h2>
-              <div class="form-grid">
-                <div class="field">
-                  <label for="specialty">Specialty</label>
-                  <select id="specialty">
-                    <option>Cardiology</option>
-                    <option>Pediatrics</option>
-                    <option>Neurology</option>
-                    <option>General Medicine</option>
-                  </select>
+              <fieldset class="form-section">
+                <legend>Doctor &amp; schedule</legend>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="specialty">Specialty</label>
+                    <select id="specialty">
+                      <option>Cardiology</option>
+                      <option>Pediatrics</option>
+                      <option>Neurology</option>
+                      <option>General Medicine</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="doctor">Doctor</label>
+                    <select id="doctor">
+                      <option>Dr. Yousuf Ali</option>
+                      <option>Dr. Nadia Karim</option>
+                      <option>Dr. Rafiq Ahmed</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="date">Preferred date</label>
+                    <input id="date" type="date">
+                  </div>
+                  <div class="field">
+                    <label for="time">Available time</label>
+                    <select id="time">
+                      <option>10:30 AM</option>
+                      <option>11:00 AM</option>
+                      <option>02:00 PM</option>
+                    </select>
+                  </div>
                 </div>
-                <div class="field">
-                  <label for="doctor">Doctor</label>
-                  <select id="doctor">
-                    <option>Dr. Yousuf Ali</option>
-                    <option>Dr. Nadia Karim</option>
-                    <option>Dr. Rafiq Ahmed</option>
-                  </select>
+              </fieldset>
+              <fieldset class="form-section">
+                <legend>Visit information</legend>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="visit">Visit type</label>
+                    <select id="visit">
+                      <option>New visit</option>
+                      <option>Follow-up</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="name">Patient name</label>
+                    <input id="name" value="Rahim Ahmed">
+                  </div>
+                  <div class="field full">
+                    <label for="reason">Reason for visit</label>
+                    <textarea id="reason" placeholder="Share a brief note for your doctor"></textarea>
+                  </div>
                 </div>
-                <div class="field">
-                  <label for="date">Preferred date</label>
-                  <input id="date" type="date">
-                </div>
-                <div class="field">
-                  <label for="time">Available time</label>
-                  <select id="time">
-                    <option>10:30 AM</option>
-                    <option>11:00 AM</option>
-                    <option>02:00 PM</option>
-                  </select>
-                </div>
-                <div class="field">
-                  <label for="visit">Visit type</label>
-                  <select id="visit">
-                    <option>New visit</option>
-                    <option>Follow-up</option>
-                  </select>
-                </div>
-                <div class="field">
-                  <label for="name">Patient name</label>
-                  <input id="name" value="Rahim Ahmed">
-                </div>
-                <div class="field full">
-                  <label for="reason">Reason for visit</label>
-                  <textarea id="reason" placeholder="Share a brief note for your doctor"></textarea>
-                </div>
-              </div>
-              <div class="button-row">
+              </fieldset>
+              <div class="button-row form-actions">
                 <button type="submit" class="primary">Confirm appointment</button>
                 <a class="button" href="patient_find_doctors.html">Choose a doctor</a>
               </div>

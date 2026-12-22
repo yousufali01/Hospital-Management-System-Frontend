@@ -31,7 +31,10 @@
         <!-- Page Header & Navigation -->
         <header class="topbar">
           <h1>My Appointments</h1>
-          <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="patient_profile.html"><span class="avatar" aria-hidden="true">RA</span><span>Rahim Ahmed</span></a>
+          </div>
         </header>
         <div class="content">
           <!-- Page Content Section -->
@@ -45,31 +48,47 @@
               <h2>Upcoming</h2>
               <a class="button primary" href="patient_book_appointment.html">+ Book appointment</a>
             </div>
-            <div class="rows">
-              <div class="row">
-                <div class="person">
-                  <span class="avatar">YA</span>
-                  <span>
-                    Dr. Yousuf Ali
-                    <br>
-                    <small>Cardiology · Token A024</small>
-                  </span>
-                </div>
-                <span>Today · 10:30 AM · Chamber 02</span>
-                <span class="status">Confirmed</span>
-              </div>
-              <div class="row">
-                <div class="person">
-                  <span class="avatar">NK</span>
-                  <span>
-                    Dr. Nadia Karim
-                    <br>
-                    <small>Pediatrics</small>
-                  </span>
-                </div>
-                <span>Fri, 26 Dec · 9:00 AM</span>
-                <span class="status pending">Pending</span>
-              </div>
+            <div class="table-wrap">
+              <table class="table-stack appointment-table">
+                <caption class="visually-hidden">Upcoming appointments</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Doctor</th>
+                    <th scope="col">Date &amp; time</th>
+                    <th scope="col">Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Doctor">
+                      <div class="person">
+                        <span class="avatar">YA</span>
+                        <span>
+                          Dr. Yousuf Ali
+                          <br>
+                          <small>Cardiology · Token A024</small>
+                        </span>
+                      </div>
+                    </td>
+                    <td data-label="Date &amp; time">Today · 10:30 AM · Chamber 02</td>
+                    <td data-label="Status"><span class="status">Confirmed</span></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Doctor">
+                      <div class="person">
+                        <span class="avatar">NK</span>
+                        <span>
+                          Dr. Nadia Karim
+                          <br>
+                          <small>Pediatrics</small>
+                        </span>
+                      </div>
+                    </td>
+                    <td data-label="Date &amp; time">Fri, 26 Dec · 9:00 AM</td>
+                    <td data-label="Status"><span class="status pending">Pending</span></td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
             <div class="button-row">
               <a class="button outline" href="queue_tracker.html">Track active token</a>
@@ -78,34 +97,52 @@
           </section>
           <!-- Information Card -->
           <section class="card">
-            <h2>Past appointments</h2>
-            <div class="rows">
-              <div class="row">
-                <div class="person">
-                  <span class="avatar">RA</span>
-                  <span>
-                    Dr. Rafiq Ahmed
-                    <br>
-                    <small>Neurology</small>
-                  </span>
-                </div>
-                <span>08 Dec 2026 · 2:00 PM</span>
-                <span class="status">Completed</span>
-              </div>
-              <div class="row">
-                <div class="person">
-                  <span class="avatar">YA</span>
-                  <span>
-                    Dr. Yousuf Ali
-                    <br>
-                    <small>Cardiology</small>
-                  </span>
-                </div>
-                <span>21 Nov 2026 · 11:00 AM</span>
-                <span class="status">Completed</span>
-              </div>
+            <div class="section-heading">
+              <h2>Past appointments</h2>
+              <a href="patient_dashboard.html">View notes and prescriptions →</a>
             </div>
-            <a href="patient_dashboard.html">View notes and prescriptions →</a>
+            <div class="table-wrap">
+              <table class="table-stack appointment-table">
+                <caption class="visually-hidden">Past appointments</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Doctor</th>
+                    <th scope="col">Date &amp; time</th>
+                    <th scope="col">Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Doctor">
+                      <div class="person">
+                        <span class="avatar">RA</span>
+                        <span>
+                          Dr. Rafiq Ahmed
+                          <br>
+                          <small>Neurology</small>
+                        </span>
+                      </div>
+                    </td>
+                    <td data-label="Date &amp; time">08 Dec 2026 · 2:00 PM</td>
+                    <td data-label="Status"><span class="status">Completed</span></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Doctor">
+                      <div class="person">
+                        <span class="avatar">YA</span>
+                        <span>
+                          Dr. Yousuf Ali
+                          <br>
+                          <small>Cardiology</small>
+                        </span>
+                      </div>
+                    </td>
+                    <td data-label="Date &amp; time">21 Nov 2026 · 11:00 AM</td>
+                    <td data-label="Status"><span class="status">Completed</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </section>
         </div>
       </main>
