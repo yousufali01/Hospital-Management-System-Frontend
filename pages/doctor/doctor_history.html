@@ -31,7 +31,10 @@
         <!-- Page Header & Navigation -->
         <header class="topbar">
           <h1>Appointment History</h1>
-          <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="doctor_profile.html"><span class="avatar" aria-hidden="true">YA</span><span>Dr. Yousuf Ali</span></a>
+          </div>
         </header>
         <div class="content">
           <!-- Page Content Section -->
@@ -40,7 +43,7 @@
             <p>Consultation records and patient follow-ups.</p>
           </section>
           <!-- Information Card -->
-          <section class="card">
+          <section class="card filter-card">
             <div class="form-grid">
               <div class="field">
                 <label for="date-range">Date range</label>
@@ -61,41 +64,41 @@
           <section class="card">
             <div class="table-wrap">
               <!-- Patient, Doctor, or Token Details Table -->
-              <table>
+              <table class="table-stack">
                 <thead>
                   <tr>
-                    <th>Date</th>
-                    <th>Patient</th>
-                    <th>Token</th>
-                    <th>Visit type</th>
-                    <th>Outcome</th>
-                    <th>Record</th>
+                    <th scope="col">Date</th>
+                    <th scope="col">Patient</th>
+                    <th scope="col">Token</th>
+                    <th scope="col">Visit type</th>
+                    <th scope="col">Outcome</th>
+                    <th scope="col">Record</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td>08 Dec 2026</td>
-                    <td>Rahim Ahmed</td>
-                    <td class="token">A041</td>
-                    <td>Follow-up</td>
-                    <td><span class="pill green">Completed</span></td>
-                    <td><a href="doctor_consultation.html">View notes</a></td>
+                    <td data-label="Date">08 Dec 2026</td>
+                    <td data-label="Patient">Rahim Ahmed</td>
+                    <td class="token" data-label="Token">A041</td>
+                    <td data-label="Visit type">Follow-up</td>
+                    <td data-label="Outcome"><span class="pill green">Completed</span></td>
+                    <td data-label="Record"><a href="doctor_consultation.html">View notes</a></td>
                   </tr>
                   <tr>
-                    <td>08 Dec 2026</td>
-                    <td>Nusrat Jahan</td>
-                    <td class="token">A040</td>
-                    <td>New visit</td>
-                    <td><span class="pill green">Completed</span></td>
-                    <td><a href="doctor_consultation.html">View notes</a></td>
+                    <td data-label="Date">08 Dec 2026</td>
+                    <td data-label="Patient">Nusrat Jahan</td>
+                    <td class="token" data-label="Token">A040</td>
+                    <td data-label="Visit type">New visit</td>
+                    <td data-label="Outcome"><span class="pill green">Completed</span></td>
+                    <td data-label="Record"><a href="doctor_consultation.html">View notes</a></td>
                   </tr>
                   <tr>
-                    <td>07 Dec 2026</td>
-                    <td>Tanvir Hasan</td>
-                    <td class="token">A036</td>
-                    <td>Follow-up</td>
-                    <td><span class="pill green">Completed</span></td>
-                    <td><a href="doctor_consultation.html">View notes</a></td>
+                    <td data-label="Date">07 Dec 2026</td>
+                    <td data-label="Patient">Tanvir Hasan</td>
+                    <td class="token" data-label="Token">A036</td>
+                    <td data-label="Visit type">Follow-up</td>
+                    <td data-label="Outcome"><span class="pill green">Completed</span></td>
+                    <td data-label="Record"><a href="doctor_consultation.html">View notes</a></td>
                   </tr>
                 </tbody>
               </table>

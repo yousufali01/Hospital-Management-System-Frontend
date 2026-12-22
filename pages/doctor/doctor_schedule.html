@@ -31,7 +31,10 @@
         <!-- Page Header & Navigation -->
         <header class="topbar">
           <h1>My Schedule</h1>
-          <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="doctor_profile.html"><span class="avatar" aria-hidden="true">YA</span><span>Dr. Yousuf Ali</span></a>
+          </div>
         </header>
         <div class="content">
           <!-- Page Content Section -->
@@ -62,51 +65,51 @@
             <h2>Weekly schedule</h2>
             <div class="table-wrap">
               <!-- Patient, Doctor, or Token Details Table -->
-              <table>
+              <table class="table-stack">
                 <thead>
                   <tr>
-                    <th>Day</th>
-                    <th>Session</th>
-                    <th>Hours</th>
-                    <th>Location</th>
-                    <th>Status</th>
+                    <th scope="col">Day</th>
+                    <th scope="col">Session</th>
+                    <th scope="col">Hours</th>
+                    <th scope="col">Location</th>
+                    <th scope="col">Status</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr>
-                    <td>Monday</td>
-                    <td>Morning clinic</td>
-                    <td>09:00 AM – 01:00 PM</td>
-                    <td>Chamber 02</td>
-                    <td><span class="pill green">Today</span></td>
+                  <tr class="today-row">
+                    <td data-label="Day">Monday</td>
+                    <td data-label="Session">Morning clinic</td>
+                    <td data-label="Hours">09:00 AM – 01:00 PM</td>
+                    <td data-label="Location">Chamber 02</td>
+                    <td data-label="Status"><span class="pill green">Today</span></td>
                   </tr>
                   <tr>
-                    <td>Tuesday</td>
-                    <td>Evening clinic</td>
-                    <td>03:00 PM – 07:00 PM</td>
-                    <td>Chamber 02</td>
-                    <td><span class="pill blue">Scheduled</span></td>
+                    <td data-label="Day">Tuesday</td>
+                    <td data-label="Session">Evening clinic</td>
+                    <td data-label="Hours">03:00 PM – 07:00 PM</td>
+                    <td data-label="Location">Chamber 02</td>
+                    <td data-label="Status"><span class="pill blue">Scheduled</span></td>
                   </tr>
                   <tr>
-                    <td>Wednesday</td>
-                    <td>Morning clinic</td>
-                    <td>09:00 AM – 01:00 PM</td>
-                    <td>Chamber 02</td>
-                    <td><span class="pill blue">Scheduled</span></td>
+                    <td data-label="Day">Wednesday</td>
+                    <td data-label="Session">Morning clinic</td>
+                    <td data-label="Hours">09:00 AM – 01:00 PM</td>
+                    <td data-label="Location">Chamber 02</td>
+                    <td data-label="Status"><span class="pill blue">Scheduled</span></td>
                   </tr>
                   <tr>
-                    <td>Thursday</td>
-                    <td>Evening clinic</td>
-                    <td>03:00 PM – 07:00 PM</td>
-                    <td>Chamber 02</td>
-                    <td><span class="pill blue">Scheduled</span></td>
+                    <td data-label="Day">Thursday</td>
+                    <td data-label="Session">Evening clinic</td>
+                    <td data-label="Hours">03:00 PM – 07:00 PM</td>
+                    <td data-label="Location">Chamber 02</td>
+                    <td data-label="Status"><span class="pill blue">Scheduled</span></td>
                   </tr>
-                  <tr>
-                    <td>Friday</td>
-                    <td>Unavailable</td>
-                    <td>—</td>
-                    <td>—</td>
-                    <td><span class="pill">Off</span></td>
+                  <tr class="off-row">
+                    <td data-label="Day">Friday</td>
+                    <td data-label="Session">Unavailable</td>
+                    <td data-label="Hours">—</td>
+                    <td data-label="Location">—</td>
+                    <td data-label="Status"><span class="pill">Off</span></td>
                   </tr>
                 </tbody>
               </table>

@@ -31,11 +31,14 @@
         <!-- Page Header & Navigation -->
         <header class="topbar">
           <h1>My Profile</h1>
-          <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="doctor_profile.html"><span class="avatar" aria-hidden="true">YA</span><span>Dr. Yousuf Ali</span></a>
+          </div>
         </header>
         <div class="content">
-          <!-- Information Card -->
-          <section class="card">
+          <!-- Profile Summary -->
+          <section class="card profile-header">
             <div class="person">
               <span class="avatar">YA</span>
               <span>
@@ -43,25 +46,28 @@
                 <br>
                 <small>Consultant Cardiologist · UCare Main Hospital</small>
               </span>
-              <span class="pill blue">Verified</span>
             </div>
+            <span class="pill blue">Verified</span>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
             <div class="info-grid profile-info-grid">
-              <div class="info-box">
-                <span>Specialty</span>
-                <strong>Cardiology</strong>
-              </div>
-              <div class="info-box">
-                <span>Experience</span>
-                <strong>12 years</strong>
-              </div>
-              <div class="info-box">
-                <span>Consultation</span>
-                <strong>Chamber 02</strong>
-              </div>
-              <div class="info-box">
-                <span>Contact</span>
-                <strong>doctor@ucare.example</strong>
-              </div>
+                <div class="info-box">
+                  <span>Specialty</span>
+                  <strong>Cardiology</strong>
+                </div>
+                <div class="info-box">
+                  <span>Experience</span>
+                  <strong>12 years</strong>
+                </div>
+                <div class="info-box">
+                  <span>Consultation</span>
+                  <strong>Chamber 02</strong>
+                </div>
+                <div class="info-box">
+                  <span>Contact</span>
+                  <strong>doctor@ucare.example</strong>
+                </div>
             </div>
           </section>
           <!-- Information Card -->
@@ -87,7 +93,7 @@
                   <input id="contact" type="email" value="doctor@ucare.example">
                 </div>
               </div>
-              <div class="button-row">
+              <div class="button-row form-actions">
                 <button class="primary">Save profile</button>
                 <a class="button outline" href="doctor_schedule.html">Manage schedule</a>
               </div>

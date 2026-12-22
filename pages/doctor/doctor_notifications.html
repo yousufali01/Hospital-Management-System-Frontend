@@ -31,7 +31,10 @@
         <!-- Page Header & Navigation -->
         <header class="topbar">
           <h1>Notifications</h1>
-          <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="doctor_profile.html"><span class="avatar" aria-hidden="true">YA</span><span>Dr. Yousuf Ali</span></a>
+          </div>
         </header>
         <div class="content">
           <!-- Page Content Section -->
@@ -39,40 +42,35 @@
             <h2>Clinic updates</h2>
             <p>Queue activity, appointment changes and care-team alerts.</p>
           </section>
-          <!-- Information Card -->
-          <section class="card">
-            <div class="rows">
-              <!-- Information Card -->
-              <article class="row">
-                <span class="pill orange">Queue</span>
-                <span>
+          <!-- Notification Cards -->
+          <section class="notification-list" aria-label="Notifications">
+              <article class="notification queue unread">
+                <span class="notification-icon" aria-hidden="true"></span>
+                <div class="notification-body">
+                  <span class="pill orange">Queue</span>
                   <strong>Squeeze-In request from Rahim Ahmed</strong>
-                  <br>
                   <small>Token A024 · Waiting for review</small>
-                </span>
+                </div>
                 <a href="doctor_queue.html">Review →</a>
               </article>
-              <!-- Information Card -->
-              <article class="row">
-                <span class="pill red">Urgent</span>
-                <span>
+              <article class="notification urgent">
+                <span class="notification-icon" aria-hidden="true"></span>
+                <div class="notification-body">
+                  <span class="pill red">Urgent</span>
                   <strong>Emergency patient added to the queue</strong>
-                  <br>
                   <small>Token E-001 · Requires priority assessment</small>
-                </span>
+                </div>
                 <a href="doctor_queue.html">Open queue →</a>
               </article>
-              <!-- Information Card -->
-              <article class="row">
-                <span class="pill blue">Schedule</span>
-                <span>
+              <article class="notification schedule">
+                <span class="notification-icon" aria-hidden="true"></span>
+                <div class="notification-body">
+                  <span class="pill blue">Schedule</span>
                   <strong>Clinic schedule reminder</strong>
-                  <br>
                   <small>Your Cardiology session starts at 9:00 AM.</small>
-                </span>
-                <small>Today</small>
+                </div>
+                <small class="notification-time">Today</small>
               </article>
-            </div>
           </section>
         </div>
       </main>

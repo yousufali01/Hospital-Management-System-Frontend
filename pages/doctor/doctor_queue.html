@@ -38,6 +38,7 @@
           <div class="topbar-actions">
             <input aria-label="Search patient" placeholder="Search patient or token...">
             <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="doctor_profile.html"><span class="avatar" aria-hidden="true">YA</span><span>Dr. Yousuf Ali</span></a>
           </div>
         </header>
         <div class="content">
@@ -90,69 +91,69 @@
             </div>
             <div class="table-wrap">
               <!-- Patient, Doctor, or Token Details Table -->
-              <table>
+              <table class="table-stack">
                 <thead>
                   <tr>
-                    <th>Token</th>
-                    <th>Patient</th>
-                    <th>Visit type</th>
-                    <th>Waiting since</th>
-                    <th>Status</th>
-                    <th>Action</th>
+                    <th scope="col">Token</th>
+                    <th scope="col">Patient</th>
+                    <th scope="col">Visit type</th>
+                    <th scope="col">Waiting since</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Action</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr class="emergency-row">
-                    <td class="token">E-001</td>
-                    <td>
+                    <td class="token" data-label="Token">E-001</td>
+                    <td data-label="Patient">
                       <strong>Unknown male, 45</strong>
                       <br>
                       <span class="badge urgent">Urgent</span>
                     </td>
-                    <td>Emergency</td>
-                    <td>09:48 AM</td>
-                    <td><span class="pill red">Emergency</span></td>
-                    <td><a class="button outline" href="doctor_consultation.html">Open</a></td>
+                    <td data-label="Visit type">Emergency</td>
+                    <td data-label="Waiting since">09:48 AM</td>
+                    <td data-label="Status"><span class="pill red">Emergency</span></td>
+                    <td data-label="Action"><a class="button outline" href="doctor_consultation.html">Open</a></td>
                   </tr>
                   <tr>
-                    <td class="token">A019</td>
-                    <td>
+                    <td class="token" data-label="Token">A019</td>
+                    <td data-label="Patient">
                       <strong>Ayesha Rahman</strong>
                       <br>
                       <span class="badge">New visit</span>
                     </td>
-                    <td>New visit</td>
-                    <td>09:00 AM</td>
-                    <td><span class="pill blue">In consultation</span></td>
-                    <td><a class="button primary" href="doctor_consultation.html">Consult</a></td>
+                    <td data-label="Visit type">New visit</td>
+                    <td data-label="Waiting since">09:00 AM</td>
+                    <td data-label="Status"><span class="pill blue">In consultation</span></td>
+                    <td data-label="Action"><a class="button primary" href="doctor_consultation.html">Consult</a></td>
                   </tr>
                   <tr>
-                    <td class="token">A020</td>
-                    <td><strong>Tanvir Hasan</strong></td>
-                    <td>Follow-up</td>
-                    <td>09:12 AM</td>
-                    <td><span class="pill orange">Waiting</span></td>
-                    <td><a class="button" href="#move-a020">Move up</a></td>
+                    <td class="token" data-label="Token">A020</td>
+                    <td data-label="Patient"><strong>Tanvir Hasan</strong></td>
+                    <td data-label="Visit type">Follow-up</td>
+                    <td data-label="Waiting since">09:12 AM</td>
+                    <td data-label="Status"><span class="pill orange">Waiting</span></td>
+                    <td data-label="Action"><a class="button" href="#move-a020">Move up</a></td>
                   </tr>
                   <tr>
-                    <td class="token">A021</td>
-                    <td><strong>Nusrat Jahan</strong></td>
-                    <td>New visit</td>
-                    <td>09:25 AM</td>
-                    <td><span class="pill orange">Waiting</span></td>
-                    <td><a class="button" href="#move-a021">Move up</a></td>
+                    <td class="token" data-label="Token">A021</td>
+                    <td data-label="Patient"><strong>Nusrat Jahan</strong></td>
+                    <td data-label="Visit type">New visit</td>
+                    <td data-label="Waiting since">09:25 AM</td>
+                    <td data-label="Status"><span class="pill orange">Waiting</span></td>
+                    <td data-label="Action"><a class="button" href="#move-a021">Move up</a></td>
                   </tr>
                   <tr>
-                    <td class="token">A024</td>
-                    <td>
+                    <td class="token" data-label="Token">A024</td>
+                    <td data-label="Patient">
                       <strong>Rahim Ahmed</strong>
                       <br>
                       <span class="badge early early-check-in-badge">Early check-in</span>
                     </td>
-                    <td>Follow-up</td>
-                    <td>10:02 AM</td>
-                    <td><span class="pill orange">Waiting</span></td>
-                    <td><a class="button primary" href="doctor_consultation.html">Open patient</a></td>
+                    <td data-label="Visit type">Follow-up</td>
+                    <td data-label="Waiting since">10:02 AM</td>
+                    <td data-label="Status"><span class="pill orange">Waiting</span></td>
+                    <td data-label="Action"><a class="button primary" href="doctor_consultation.html">Open patient</a></td>
                   </tr>
                 </tbody>
               </table>
