@@ -1,0 +1,108 @@
+<!-- File purpose: Doctor completed appointment history. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Appointment History | U-Care</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/doctor.css">
+  </head>
+  <body class="doctor-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="doctor_dashboard.html">U-CARE</a>
+        <span class="portal-tag">DOCTOR PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a href="doctor_dashboard.html">Dashboard</a>
+          <a href="doctor_queue.html">Patient Queue</a>
+          <a href="doctor_consultation.html">Consultation</a>
+          <a class="active" href="doctor_history.html">Appointment History</a>
+          <a href="doctor_schedule.html">My Schedule</a>
+          <a href="doctor_notifications.html">Notifications</a>
+          <a href="doctor_profile.html">My Profile</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Appointment History</h1>
+          <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome">
+            <h2>Completed visits</h2>
+            <p>Consultation records and patient follow-ups.</p>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="form-grid">
+              <div class="field">
+                <label for="date-range">Date range</label>
+                <select id="date-range">
+                  <option>Last 30 days</option>
+                  <option>Last 90 days</option>
+                  <option>This year</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="search">Patient or token</label>
+                <input id="search" placeholder="Search history">
+              </div>
+            </div>
+            <div class="button-row"><button class="primary">Filter appointments</button></div>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="table-wrap">
+              <!-- Patient, Doctor, or Token Details Table -->
+              <table>
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>Patient</th>
+                    <th>Token</th>
+                    <th>Visit type</th>
+                    <th>Outcome</th>
+                    <th>Record</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>08 Dec 2026</td>
+                    <td>Rahim Ahmed</td>
+                    <td class="token">A041</td>
+                    <td>Follow-up</td>
+                    <td><span class="pill green">Completed</span></td>
+                    <td><a href="doctor_consultation.html">View notes</a></td>
+                  </tr>
+                  <tr>
+                    <td>08 Dec 2026</td>
+                    <td>Nusrat Jahan</td>
+                    <td class="token">A040</td>
+                    <td>New visit</td>
+                    <td><span class="pill green">Completed</span></td>
+                    <td><a href="doctor_consultation.html">View notes</a></td>
+                  </tr>
+                  <tr>
+                    <td>07 Dec 2026</td>
+                    <td>Tanvir Hasan</td>
+                    <td class="token">A036</td>
+                    <td>Follow-up</td>
+                    <td><span class="pill green">Completed</span></td>
+                    <td><a href="doctor_consultation.html">View notes</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,189 @@
+/* File purpose: Standalone white Airport-style live token display board. */
+
+/* Live Board Color Palette */
+.display-board {
+  min-height: 100vh;
+  padding: 32px clamp(18px, 4vw, 70px);
+  background: #f7f8fa;
+  color: #202a36;
+}
+
+/* Board Header & Hospital Branding */
+.board-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid #dfe4ea;
+}
+
+.board-brand {
+  color: #0b7780;
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+}
+
+.board-header h1 {
+  margin: 0;
+  color: #17243b;
+  font-size: clamp(20px, 3vw, 34px);
+  letter-spacing: 0.08em;
+}
+
+.board-clock {
+  color: #43536a;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* Current Token & Chamber Call */
+.board-feature {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 25px 0;
+  padding: 20px 26px;
+  border: 1px solid #b8dce2;
+  border-radius: 12px;
+  background: #edf8fa;
+}
+
+.board-feature .now {
+  color: #087c67;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+}
+
+.board-feature strong {
+  display: block;
+  margin-top: 6px;
+  color: #17243b;
+  font-size: clamp(30px, 5vw, 54px);
+}
+
+.board-arrow {
+  color: #187b69;
+}
+
+.board-feature .board-status {
+  white-space: nowrap;
+}
+
+/* Airport-Style Token Table */
+.board-table {
+  overflow-x: auto;
+  border: 1px solid #dfe4ea;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px #17243b0a;
+}
+
+.board-table table {
+  width: 100%;
+  min-width: 800px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.board-table th {
+  padding: 17px 20px;
+  background: #f0f3f6;
+  color: #596779;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.board-table td {
+  padding: 20px;
+  border-top: 1px solid #e4e8ed;
+  color: #313e4e;
+  font-size: 16px;
+}
+
+.board-table td:first-child,
+.board-table td:nth-child(4) {
+  color: #17243b;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.board-table tr.calling-row {
+  background: #f0faf6;
+}
+
+.board-table tr.completed-row {
+  color: #87919d;
+}
+
+/* Color-Coded Calling, Waiting, and Completed Status */
+.board-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #eef1f4;
+  color: #5e6875;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+
+.board-status.calling {
+  background: #dff4e9;
+  color: #17613c;
+}
+
+.board-status.waiting {
+  background: #fff3d8;
+  color: #76520a;
+}
+
+.board-status.completed {
+  background: #eceff2;
+  color: #687381;
+}
+
+/* Board Footer & Portal Navigation */
+.board-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 20px;
+  color: #596779;
+  font-size: 13px;
+}
+
+.board-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.board-navigation .button {
+  border-color: #dfe4ea;
+  color: #263349;
+}
+
+@media (max-width: 640px) {
+  .board-header {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .board-header h1 {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .board-feature,
+  .board-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

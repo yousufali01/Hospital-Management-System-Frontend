@@ -1,0 +1,81 @@
+<!-- File purpose: Doctor notifications. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Notifications | U-Care Doctor Portal</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/doctor.css">
+  </head>
+  <body class="doctor-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="doctor_dashboard.html">U-CARE</a>
+        <span class="portal-tag">DOCTOR PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a href="doctor_dashboard.html">Dashboard</a>
+          <a href="doctor_queue.html">Patient Queue</a>
+          <a href="doctor_consultation.html">Consultation</a>
+          <a href="doctor_history.html">Appointment History</a>
+          <a href="doctor_schedule.html">My Schedule</a>
+          <a class="active" href="doctor_notifications.html">Notifications</a>
+          <a href="doctor_profile.html">My Profile</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Notifications</h1>
+          <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome">
+            <h2>Clinic updates</h2>
+            <p>Queue activity, appointment changes and care-team alerts.</p>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="rows">
+              <!-- Information Card -->
+              <article class="row">
+                <span class="pill orange">Queue</span>
+                <span>
+                  <strong>Squeeze-In request from Rahim Ahmed</strong>
+                  <br>
+                  <small>Token A024 · Waiting for review</small>
+                </span>
+                <a href="doctor_queue.html">Review →</a>
+              </article>
+              <!-- Information Card -->
+              <article class="row">
+                <span class="pill red">Urgent</span>
+                <span>
+                  <strong>Emergency patient added to the queue</strong>
+                  <br>
+                  <small>Token E-001 · Requires priority assessment</small>
+                </span>
+                <a href="doctor_queue.html">Open queue →</a>
+              </article>
+              <!-- Information Card -->
+              <article class="row">
+                <span class="pill blue">Schedule</span>
+                <span>
+                  <strong>Clinic schedule reminder</strong>
+                  <br>
+                  <small>Your Cardiology session starts at 9:00 AM.</small>
+                </span>
+                <small>Today</small>
+              </article>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
